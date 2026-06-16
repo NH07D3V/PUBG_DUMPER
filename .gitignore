@@ -1,0 +1,35 @@
+# === Visual Studio Garbage Files ===
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.idb
+*.pdb
+*.ilk
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.cache
+*.ilk
+*.log
+*.tlog
+*.obj
+*.iobj
+*.ipdb
+*.db
+
+# === OS Garbage Files ===
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# === Web/PHP/Env Config Files ===
+.env
+.env.local
+node_modules/
+vendor/
